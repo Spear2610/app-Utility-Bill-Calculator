@@ -1,0 +1,32 @@
+{
+  "short_name": "Bill Calc",
+  "name": "Utility Bill Calculator",
+  "description": "Calculadora de servicios públicos para liquidación y distribución de facturas de agua, luz y gas en hogares bifamiliares.",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#F5F4F1",
+  "theme_color": "#1B3A6B",
+  "display": "standalone",
+  "orientation": "portrait",
+  "scope": "/",
+  "lang": "es"
+}

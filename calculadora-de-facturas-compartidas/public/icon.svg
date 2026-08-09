@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="110" fill="#1B3A6B"/>
+  <circle cx="256" cy="256" r="200" fill="#254B85" />
+  <!-- Water Drop (Blue) -->
+  <path d="M 190,150 C 190,150 130,230 130,280 C 130,313 157,340 190,340 C 223,340 250,313 250,280 C 250,230 190,150 190,150 Z" fill="#0284C7"/>
+  <!-- Flame (Orange/Red - Gas) -->
+  <path d="M 322,150 C 322,150 382,230 382,280 C 382,313 355,340 322,340 C 289,340 262,313 262,280 C 262,230 322,150 322,150 Z" fill="#EA580C"/>
+  <path d="M 322,200 C 322,200 355,250 355,285 C 355,303 340,318 322,318 C 304,318 289,303 289,285 C 289,250 322,200 322,200 Z" fill="#F97316"/>
+  <!-- Light Bulb (Yellow - Electricity) -->
+  <path d="M 256,190 C 222,190 195,217 195,251 C 195,272 206,290 223,300 L 223,325 C 223,330 227,335 233,335 L 279,335 C 285,335 289,330 289,325 L 289,300 C 306,290 317,272 317,251 C 317,217 290,190 256,190 Z" fill="#F59E0B"/>
+  <rect x="233" y="342" width="46" height="10" rx="3" fill="#E2E8F0"/>
+  <rect x="238" y="356" width="36" height="8" rx="3" fill="#CBD5E1"/>
+  <!-- Glow rays -->
+  <line x1="256" y1="140" x2="256" y2="165" stroke="#FBBF24" stroke-width="10" stroke-linecap="round"/>
+  <line x1="170" y1="170" x2="188" y2="188" stroke="#FBBF24" stroke-width="10" stroke-linecap="round"/>
+  <line x1="342" y1="170" x2="324" y2="188" stroke="#FBBF24" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Utility Bill Calculator",
+  "description": "Aplicación interactiva optimizada para adultos mayores que calcula la distribución de facturas de servicios públicos (Gas, Agua y Luz/Aseo) entre inquilinos y arrendatarios de una vivienda bifamiliar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
